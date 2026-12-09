@@ -1,8 +1,8 @@
-# Battery Pack Designer – free 18650 / 21700 battery pack calculator
+# Voltsmith – free battery pack designer & flight time calculator (18650 / 21700)
 
 ### ▶ [Open the app](https://ronenshur-droid.github.io/battery-pack-designer/) – free, no sign-up, works on phone and PC
 
-[![Battery Pack Designer screenshot](og.png)](https://ronenshur-droid.github.io/battery-pack-designer/)
+[![Voltsmith battery pack designer screenshot](og.png)](https://ronenshur-droid.github.io/battery-pack-designer/)
 
 Design a lithium battery pack in minutes: enter your battery bay size, pick the cell
 (18650, 21700, 14500, 26650, 32700 – Molicel P28A, P42A, Samsung 30Q, 40T and more) and the

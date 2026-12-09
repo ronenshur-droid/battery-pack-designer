@@ -34,3 +34,8 @@ connection to load three.js).
 
 If the tool helped you, you can support it with the PayPal button in the app. ⭐ Star this
 repo to help other builders find it.
+
+## Copyright
+
+© 2026 Ronen Shur. All rights reserved. The code in this repository is published only to run the
+website. Copying, re-hosting or reusing it is not allowed – see [LICENSE](LICENSE).
